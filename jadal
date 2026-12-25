@@ -1,1 +1,3 @@
 In this chapter, we will discuss in detail about file management in Linux/Unix. All the data in Linux is organized into files and all these files are organized into different directories. These directories are organized into a tree-like structure called the filesystem.
+First Column − Represents the file type and the permission given on the file. Below is the description of all type of files.
+Second Column − Represents the number of memory blocks taken by the file or directory.
